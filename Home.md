@@ -30,4 +30,18 @@ Aquí es para elegir el servidor de base de datos. En nuestro caso será **MySQL
 
 ![](https://github.com/ManelGarcia/UF4A1-moodle-/blob/main/5.png)
 
-Arriba habrá que 
+Arriba habrá que elegir la dirección, el nombre de la base, el usuario root sin contraseña, el prefijo de la tabla y el puerto que es el mismo que utiliza **MySQL**.
+
+![](https://github.com/ManelGarcia/UF4A1-moodle/blob/main/6.png)
+
+Esta pantalla es para las comprobaciones sobre el servidor. Si esta correctamente saldrá un **OK** de color verde, si tiene alguna característica mejorable saldrá un **Revisar** en naranja y por ultimo si hay algún problema que no pueda ser omitido estará el **Revisar** en rojo.
+
+![](https://github.com/ManelGarcia/UF4A1-moodle/blob/main/7.png)
+
+Una vez el paso anterior este terminado saldrá una pantalla como la que se ve arriba, eso quiere decir que se está instalando todo por el momento correctamente. 
+
+Una vez se haya terminado de instalar, nos dejara introducir el usuario principal que utilizaremos.
+
+![](https://github.com/ManelGarcia/UF4A1-moodle/blob/main/9.png)
+
+Ahora nos pedirá un nombre completo, un nombre corto para mostrar y una descripción del Moodle
