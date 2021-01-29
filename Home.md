@@ -12,3 +12,6 @@ Según se menciona en la página oficial, para instalar Moodle es necesario cump
 Ahora que ya cumplimos los requisitos podemos empezar con la instalación.
 El primer paso es acceder a la pagina oficial de Moodle y descargar el archivo comprimido _(https://moodle.org/)_
 
+https://github.com/ManelGarcia/UF4A1-moodle-/blob/main/1.png
+
+El archivo tendrá que 
