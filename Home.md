@@ -45,3 +45,7 @@ Una vez se haya terminado de instalar, nos dejara introducir el usuario principa
 ![](https://github.com/ManelGarcia/UF4A1-moodle/blob/main/9.png)
 
 Ahora nos pedirá un nombre completo, un nombre corto para mostrar y una descripción del Moodle
+
+![](https://github.com/ManelGarcia/UF4A1-moodle/blob/main/10.png)
+
+Y una vez el paso anterior este completo ya tendremos un sitio de Moodle listo para su pleno funcionamiento como el que se ve arriba.
